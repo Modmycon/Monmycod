@@ -9,7 +9,7 @@
 | GTA V | PS5 / PS4 | [v4](https://github.com/Modmycon/Monmycod/releases/tag/5ATG-v4) | [เปิดอ่าน](5ATG-Monmycod/README.md) |
 | Red Dead Redemption 2 | PS5 / PS4 | [v22](https://github.com/Modmycon/Monmycod/releases/tag/2RDR-v22) | [เปิดอ่าน](2RDR-Monmycod/README.md) |
 | The Witcher 3: Wild Hunt – Remastered | PS5 | [v5](https://github.com/Modmycon/Monmycod/releases/tag/R3CWT-v5) | [เปิดอ่าน](R3CWT-Monmycod/README.md) |
-| Marvel's Spider-Man Remastered | PS5 | กำลังทดสอบ | [เปิดอ่าน](1MSR-Monmycod/README.md) |
+| Marvel's Spider-Man Remastered | PS5 | [v4](https://github.com/Modmycon/Monmycod/releases/tag/1MSR-v4) | [เปิดอ่าน](1MSR-Monmycod/README.md) |
 
 - **PS5** ใช้ไฟล์ `.elf` ต้องส่งใหม่ทุกครั้งที่เปิดเกม
 - **PS4** ใช้ไฟล์ `.pkg` ติดตั้งครั้งเดียว ห้ามติดตั้งบน PS5
