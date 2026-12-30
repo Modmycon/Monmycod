@@ -7,7 +7,7 @@
 | GTA VI | PS5 | [v25](https://github.com/Modmycon/Monmycod/releases/tag/6ATG-v25) | [เปิดอ่าน](6ATG-Monmycod/README.md) |
 | GTA VI เมนูม็อด | PS5 | [v4](https://github.com/Modmycon/Monmycod/releases/tag/6ATG-Menu-v4) | [เปิดอ่าน](6ATG-Menu-Monmycod/README.md) |
 | GTA V | PS5 / PS4 | [v4](https://github.com/Modmycon/Monmycod/releases/tag/5ATG-v4) | [เปิดอ่าน](5ATG-Monmycod/README.md) |
-| Red Dead Redemption 2 | PS5 / PS4 | [v23](https://github.com/Modmycon/Monmycod/releases/tag/2RDR-v23) | [เปิดอ่าน](2RDR-Monmycod/README.md) |
+| Red Dead Redemption 2 | PS5 / PS4 | [v24](https://github.com/Modmycon/Monmycod/releases/tag/2RDR-v24) | [เปิดอ่าน](2RDR-Monmycod/README.md) |
 | The Witcher 3: Wild Hunt – Remastered | PS5 | [v5](https://github.com/Modmycon/Monmycod/releases/tag/R3CWT-v5) | [เปิดอ่าน](R3CWT-Monmycod/README.md) |
 | Marvel's Spider-Man Remastered | PS5 | [v4](https://github.com/Modmycon/Monmycod/releases/tag/1MSR-v4) | [เปิดอ่าน](1MSR-Monmycod/README.md) |
 | Marvel's Spider-Man: Miles Morales | PS5 | [v2](https://github.com/Modmycon/Monmycod/releases/tag/MMSM-v2) | [เปิดอ่าน](MMSM-Monmycod/README.md) |
