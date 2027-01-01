@@ -11,6 +11,7 @@
 | The Witcher 3: Wild Hunt – Remastered | PS5 | [v5](https://github.com/Modmycon/Monmycod/releases/tag/R3CWT-v5) | [เปิดอ่าน](R3CWT-Monmycod/README.md) |
 | Marvel's Spider-Man Remastered (PS5) / Marvel's Spider-Man (PS4) | PS5 / PS4 | [v6](https://github.com/Modmycon/Monmycod/releases/tag/1MSR-v6) | [เปิดอ่าน](1MSR-Monmycod/README.md) |
 | Marvel's Spider-Man: Miles Morales | PS5 / PS4 | [v4](https://github.com/Modmycon/Monmycod/releases/tag/MMSM-v4) | [เปิดอ่าน](MMSM-Monmycod/README.md) |
+| UNCHARTED: Legacy of Thieves Collection (PS5) / Uncharted 4: A Thief's End (PS4) | PS5 / PS4 | [v6](https://github.com/Modmycon/Monmycod/releases/tag/CTLU-v6) | [เปิดอ่าน](CTLU-Monmycod/README.md) |
 
 - **PS5** ใช้ไฟล์ `.elf` ต้องส่งใหม่ทุกครั้งที่เปิดเกม
 - **PS4** ใช้ไฟล์ `.pkg` ติดตั้งครั้งเดียว ห้ามติดตั้งบน PS5
