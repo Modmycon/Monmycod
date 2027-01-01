@@ -7,8 +7,8 @@
 
 | เครื่อง | เกม | ไฟล์ |
 |---|---|---|
-| **PS5** | Marvel's Spider-Man: Miles Morales | [`MMSM-Monmycod_v3.elf`](https://github.com/Modmycon/Monmycod/releases/tag/MMSM-v3) |
-| **PS4** (GoldHEN) | Marvel's Spider-Man: Miles Morales | [`MMSM-Monmycod-PS4_v2.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/MMSM-v3) |
+| **PS5** | Marvel's Spider-Man: Miles Morales | [`MMSM-Monmycod_v4.elf`](https://github.com/Modmycon/Monmycod/releases/tag/MMSM-v4) |
+| **PS4** (GoldHEN) | Marvel's Spider-Man: Miles Morales | [`MMSM-Monmycod-PS4_v4.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/MMSM-v4) |
 
 ## ✅ รองรับ
 
@@ -87,6 +87,10 @@
 
 ## 📝 Change log (PS5)
 
+### v4 - 1 ม.ค. 2027
+- แก้คำแปล 4 จุด เช่น คำสั่ง "ยิง" และวิธีกดปุ่มท่า Venom
+- ฟอนต์ไทยชุดใหม่ สระและวรรณยุกต์ที่ซ้อนกันไม่ทับกันหรือลอย เช่น ค่ำ ช้ำ ค้ำ
+
 ### v3 - 31 ธ.ค. 2026
 - แก้ซับยาวๆ ที่ท้ายประโยคขาดหาย
 
@@ -96,6 +100,11 @@
 - รองรับ PPSA01411, PPSA01417, PPSA01460 และ PPSA01461 ในไฟล์เดียว
 
 ## 📝 Change log (PS4)
+
+### v4 - 1 ม.ค. 2027
+- แก้คำแปล 4 จุด เช่น คำสั่ง "ยิง" และวิธีกดปุ่มท่า Venom
+- ฟอนต์ไทยชุดใหม่ สระและวรรณยุกต์ที่ซ้อนกันไม่ทับกันหรือลอย เช่น ค่ำ ช้ำ ค้ำ
+- รูปปกใหม่ พร้อมแถบบอกเวอร์ชันที่อ่านง่ายขึ้น
 
 ### v2 - 31 ธ.ค. 2026
 - แก้ซับยาวๆ ที่ท้ายประโยคขาดหาย

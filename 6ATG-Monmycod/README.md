@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Modmycon/Monmycod/releases/tag/6ATG-v25"><b>ดาวน์โหลด</b></a>
+  <a href="https://github.com/Modmycon/Monmycod/releases/tag/6ATG-v27"><b>ดาวน์โหลด</b></a>
 </p>
 
 <p align="center"><b>แจกฟรี ห้ามจำหน่าย</b> · โดย Modmycon</p>
@@ -23,14 +23,14 @@
 | GTA VI (PS5) `PPSA01547` | 01.003.001 |
 | GTA VI (PS5) `PPSA38500` | 01.003.001 |
 
-เฟิร์มแวร์: ทดสอบแล้วบน **12.70** ส่วน 14.23 – 14.42 เพิ่มการรองรับแล้ว แต่ยังไม่มีผลยืนยัน
+เฟิร์มแวร์: ใช้ได้แล้วบน **12.70** และ **14.23** ส่วน 14.40 และ 14.42 เพิ่มการรองรับแล้ว แต่ยังไม่มีผลยืนยัน
 
 ใช้ไฟล์เดียวกันทั้ง PS5 ธรรมดาและ PS5 Pro โดยบน Pro ยังไม่มีผลยืนยัน
 
 ## วิธีใช้
 
 1. PS5 ต้อง jailbreak แล้ว และเปิด ELF loader หรือ Payload Manager ไว้
-2. ดาวน์โหลดไฟล์ `.elf` จาก[หน้า Releases](https://github.com/Modmycon/Monmycod/releases/tag/6ATG-v25)
+2. ดาวน์โหลดไฟล์ `.elf` จาก[หน้า Releases](https://github.com/Modmycon/Monmycod/releases/tag/6ATG-v27)
 3. **ปิดเกมให้สนิทก่อน**
 4. ส่งไฟล์ `.elf` เข้า PS5 ด้วย Payload Manager หรือโปรแกรมส่ง payload (ELF loader ใช้พอร์ต `9021`)
 5. รอข้อความ `พร้อมแล้ว เปิดเกมได้เลย` แล้วเปิดเกม

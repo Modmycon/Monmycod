@@ -7,8 +7,8 @@
 
 | เครื่อง | เกม | ไฟล์ |
 |---|---|---|
-| **PS5** | Marvel's Spider-Man Remastered | [`1MSR-Monmycod_v5.elf`](https://github.com/Modmycon/Monmycod/releases/tag/1MSR-v5) |
-| **PS4** (GoldHEN) | Marvel's Spider-Man | [`1MSR-Monmycod-PS4_v3.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/1MSR-v5) |
+| **PS5** | Marvel's Spider-Man Remastered | [`1MSR-Monmycod_v6.elf`](https://github.com/Modmycon/Monmycod/releases/tag/1MSR-v6) |
+| **PS4** (GoldHEN) | Marvel's Spider-Man | [`1MSR-Monmycod-PS4_v5.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/1MSR-v6) |
 
 ## ✅ รองรับ
 
@@ -87,6 +87,10 @@
 
 ## 📝 Change log (PS5)
 
+### v6 - 1 ม.ค. 2027
+- แก้คำแปลที่ผิดความหมาย เช่น Open fire จาก "เปิดไฟ" เป็น "ยิง"
+- ฟอนต์ไทยชุดใหม่ สระและวรรณยุกต์ที่ซ้อนกันไม่ทับกันหรือลอย เช่น ค่ำ ช้ำ ค้ำ
+
 ### v5 - 31 ธ.ค. 2026
 - แก้ซับยาวๆ ที่ท้ายประโยคขาดหาย
 - ย่อคำแปลบางบรรทัดให้แสดงได้ครบ
@@ -98,6 +102,11 @@
 - รองรับ PPSA01470, PPSA01467 และ PPSA01469 ในไฟล์เดียว
 
 ## 📝 Change log (PS4)
+
+### v5 - 1 ม.ค. 2027
+- แก้คำแปลที่ผิดความหมาย เช่น Open fire จาก "เปิดไฟ" เป็น "ยิง"
+- ฟอนต์ไทยชุดใหม่ สระและวรรณยุกต์ที่ซ้อนกันไม่ทับกันหรือลอย เช่น ค่ำ ช้ำ ค้ำ
+- รูปปกใหม่ พร้อมแถบบอกเวอร์ชันที่อ่านง่ายขึ้น
 
 ### v3 - 31 ธ.ค. 2026
 - แก้ซับยาวๆ ที่ท้ายประโยคขาดหาย

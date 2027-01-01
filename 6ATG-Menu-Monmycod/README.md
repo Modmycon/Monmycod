@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Modmycon/Monmycod/releases/tag/6ATG-Menu-v4"><b>ดาวน์โหลด</b></a>
+  <a href="https://github.com/Modmycon/Monmycod/releases/tag/6ATG-Menu-v5"><b>ดาวน์โหลด</b></a>
 </p>
 
 <p align="center"><b>แจกฟรี ห้ามจำหน่าย</b> · โดย Modmycon</p>
@@ -15,8 +15,8 @@
 
 ## ไฟล์ที่ใช้
 
-1. ซับไทย: `6ATG-Monmycod_v25.elf` จาก[หน้าซับไทย](https://github.com/Modmycon/Monmycod/releases/tag/6ATG-v25)
-2. เมนูม็อด: `6ATG-Menu-Monmycod_v4.elf` จาก[หน้า Releases](https://github.com/Modmycon/Monmycod/releases/tag/6ATG-Menu-v4)
+1. ซับไทย: `6ATG-Monmycod_v27.elf` จาก[หน้าซับไทย](https://github.com/Modmycon/Monmycod/releases/tag/6ATG-v27)
+2. เมนูม็อด: `6ATG-Menu-Monmycod_v5.elf` จาก[หน้า Releases](https://github.com/Modmycon/Monmycod/releases/tag/6ATG-Menu-v5)
 
 ถ้าไม่ได้ใช้ซับไทย เมนูจะเป็นภาษาอังกฤษ
 
@@ -24,7 +24,7 @@
 
 GTA VI (PS5) เวอร์ชัน 01.002.001 และ 01.003.001
 
-v4 ทดสอบแล้วบนเฟิร์มแวร์ **12.70** ส่วนเครื่องอื่นยังรอผลยืนยัน
+v5 ทดสอบบนเครื่องจริงแล้ว และต้องใช้คู่กับซับไทย v27 ขึ้นไป (ถ้าใช้กับรุ่นเก่ากว่า ตัวหนังสือไทยในเมนูจะเพี้ยน)
 
 ## วิธีใช้
 
