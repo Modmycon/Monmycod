@@ -9,8 +9,7 @@
 |---|---|---|
 | **PS5** | UNCHARTED: Legacy of Thieves Collection (Uncharted 4 และ The Lost Legacy) | [`CTLU-Monmycod_v6.elf`](https://github.com/Modmycon/Monmycod/releases/tag/CTLU-v6) |
 | **PS4** (GoldHEN) | Uncharted 4: A Thief's End | [`CTLU-Monmycod-PS4_v5.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/CTLU-v6) |
-
-ยังไม่มี The Lost Legacy สำหรับ PS4
+| **PS4** (GoldHEN) | Uncharted: The Lost Legacy | [`CTLU-Monmycod-TLL-PS4_v1.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/CTLU-TLL-v1) |
 
 ## ✅ รองรับ
 
@@ -18,13 +17,18 @@
 - เกมเวอร์ชัน 01.002.000 รหัส PPSA05684 และ PPSA05389
 - ทดสอบแล้วกับ PPSA05684 บนเฟิร์มแวร์ 12.70 ทั้งเมนู ซับ และรูปสมุดบันทึกภาษาไทย
 
-**PS4**
+**PS4: Uncharted 4: A Thief's End**
 - อัปเดต 1.33 เท่านั้น รหัส CUSA00341, CUSA00917 และ CUSA00918 บน PS4 ที่เปิด GoldHEN
 - CUSA00341 ทดสอบบนเครื่องจริงแล้ว ทั้งเมนู ซับ และรูปสมุดบันทึกภาษาไทย
 - เนื้อเรื่องหลัก (โหมดผู้เล่นหลายคนยังเป็นภาษาเดิม)
 
+**PS4: Uncharted: The Lost Legacy**
+- อัปเดต 1.09 เท่านั้น รหัส CUSA07875, CUSA09564 และ CUSA07737 บน PS4 ที่เปิด GoldHEN
+- เนื้อเรื่องหลัก (โหมดผู้เล่นหลายคนยังเป็นภาษาเดิม)
+
 ## 🧪 ยังรอผลทดสอบ
 
+- The Lost Legacy PS4 v1: ทดสอบบนคอมแล้ว แต่ยังไม่มีผลลองบนเครื่องจริง
 - PPSA05389, CUSA00917 และ CUSA00918: ถ้าไฟล์เกมไม่ตรง ม็อดจะไม่แก้อะไร
 - เฟิร์มแวร์อื่นและ PS5 Pro
 - แปลครบทั้งเกมแล้ว แต่ยังไม่ได้เล่นทดสอบจนจบ
@@ -42,7 +46,7 @@
 
 1. เปิด GoldHEN และเปิดใช้ Plugins
 2. ติดตั้งไฟล์ .pkg
-3. ปิดเกมให้สนิท แล้วเปิดแอป CTLU-Monmycod
+3. ปิดเกมให้สนิท แล้วเปิดแอป CTLU-Monmycod (Uncharted 4) หรือ CTLU-Monmycod-TLL (The Lost Legacy)
 4. กด ✕ เพื่อติดตั้ง รอจนขึ้นว่าเสร็จ
 5. กด ○ เพื่อออก แล้วเปิดเกม
 6. ตั้งภาษาในเกมตามหัวข้อด้านล่าง
@@ -72,7 +76,7 @@
 
 ## 🔧 ถ้าภาษาไทยไม่ขึ้น
 
-- เช็กเวอร์ชันเกม: PS5 01.002.000 / PS4 1.33
+- เช็กเวอร์ชันเกม: PS5 01.002.000 / Uncharted 4 PS4 1.33 / The Lost Legacy PS4 1.09
 - เช็กว่าเลือก "ไทย" ครบทั้งช่องข้อความและคำบรรยาย
 - PS5: ปิดเกมให้สนิท แล้วเริ่มใหม่ตั้งแต่ข้อ 2
 - PS4: เช็กว่าเปิด GoldHEN กับ Plugins แล้ว และเปิดแอปดูว่าขึ้นว่าติดตั้งแล้วหรือยัง
@@ -86,7 +90,8 @@
 - log มีรุ่นเครื่อง เฟิร์มแวร์ เวอร์ชันเกม และชื่อโปรแกรมที่เปิดอยู่ ไม่มีชื่อบัญชีหรือรหัสผ่าน
 
 **PS4**
-- ส่งไฟล์ /data/CTLU-Monmycod/CTLU-Monmycod-PS4.log
+- Uncharted 4: ส่งไฟล์ /data/CTLU-Monmycod/CTLU-Monmycod-PS4.log
+- The Lost Legacy: ส่งไฟล์ /data/CTLU-Monmycod-TLL/CTLU-Monmycod-TLL-PS4.log
 
 ไม่เกี่ยวข้องกับ Naughty Dog หรือ Sony  
 
@@ -106,7 +111,14 @@
 - ช่องเสียงพูดขึ้น Français ตามเดิม ช่องข้อความและคำบรรยายขึ้น "ไทย"
 - ซับและข้อความยาวๆ ตัดบรรทัดระหว่างคำ ไม่ตัดกลางคำ
 
-## 📝 Change log (PS4)
+## 📝 Change log (The Lost Legacy PS4)
+
+### v1 - 1 ม.ค. 2027
+- รุ่นแรกสำหรับ PS4: เมนู ซับ และฟอนต์ไทยของ Uncharted: The Lost Legacy (อัปเดต 1.09)
+- รูปในเกมที่แปลแล้ว 9 รูป: หนังสือภาพช่วงต้นเรื่องและข้อความปริศนา
+- ใช้คำแปลชุดเดียวกับ PS5 v6
+
+## 📝 Change log (Uncharted 4 PS4)
 
 ### v5 - 1 ม.ค. 2027
 - ลายมือในสมุดบันทึกเป็นภาษาไทย รวมรูปที่แปล 59 รูป
