@@ -8,7 +8,7 @@
 | เครื่อง | เกม | ไฟล์ |
 |---|---|---|
 | **PS5** | Marvel's Spider-Man Remastered | [`1MSR-Monmycod_v6.elf`](https://github.com/Modmycon/Monmycod/releases/tag/1MSR-v6) |
-| **PS4** (GoldHEN) | Marvel's Spider-Man | [`1MSR-Monmycod-PS4_v5.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/1MSR-v6) |
+| **PS4** (GoldHEN) | Marvel's Spider-Man | [`1MSR-Monmycod-PS4_v6.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/1MSR-PS4-v6) |
 
 ## ✅ รองรับ
 
@@ -102,6 +102,10 @@
 - รองรับ PPSA01470, PPSA01467 และ PPSA01469 ในไฟล์เดียว
 
 ## 📝 Change log (PS4)
+
+### v6 - 1 ม.ค. 2027
+- กลับไปใช้รูปปกแบบเดิม (หน้ากากสไปเดอร์แมน)
+- คำแปลและการทำงานเหมือน v5
 
 ### v5 - 1 ม.ค. 2027
 - แก้คำแปลที่ผิดความหมาย เช่น Open fire จาก "เปิดไฟ" เป็น "ยิง"

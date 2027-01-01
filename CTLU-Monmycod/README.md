@@ -8,8 +8,8 @@
 | เครื่อง | เกม | ไฟล์ |
 |---|---|---|
 | **PS5** | UNCHARTED: Legacy of Thieves Collection (Uncharted 4 และ The Lost Legacy) | [`CTLU-Monmycod_v6.elf`](https://github.com/Modmycon/Monmycod/releases/tag/CTLU-v6) |
-| **PS4** (GoldHEN) | Uncharted 4: A Thief's End | [`CTLU-Monmycod-PS4_v5.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/CTLU-v6) |
-| **PS4** (GoldHEN) | Uncharted: The Lost Legacy | [`CTLU-Monmycod-TLL-PS4_v1.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/CTLU-TLL-v1) |
+| **PS4** (GoldHEN) | Uncharted 4: A Thief's End | [`CTLU-Monmycod-PS4_v6.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/CTLU-PS4-v6) |
+| **PS4** (GoldHEN) | Uncharted: The Lost Legacy | [`CTLU-Monmycod-TLL-PS4_v2.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/CTLU-TLL-v2) |
 
 ## ✅ รองรับ
 
@@ -28,7 +28,7 @@
 
 ## 🧪 ยังรอผลทดสอบ
 
-- The Lost Legacy PS4 v1: ทดสอบบนคอมแล้ว แต่ยังไม่มีผลลองบนเครื่องจริง
+- The Lost Legacy PS4 v2: ทดสอบบนคอมแล้ว แต่ยังไม่มีผลลองบนเครื่องจริง
 - PPSA05389, CUSA00917 และ CUSA00918: ถ้าไฟล์เกมไม่ตรง ม็อดจะไม่แก้อะไร
 - เฟิร์มแวร์อื่นและ PS5 Pro
 - แปลครบทั้งเกมแล้ว แต่ยังไม่ได้เล่นทดสอบจนจบ
@@ -113,12 +113,20 @@
 
 ## 📝 Change log (The Lost Legacy PS4)
 
+### v2 - 1 ม.ค. 2027
+- เปลี่ยนรูปปกใหม่แนวการ์ตูน
+- คำแปลและการทำงานเหมือน v1
+
 ### v1 - 1 ม.ค. 2027
 - รุ่นแรกสำหรับ PS4: เมนู ซับ และฟอนต์ไทยของ Uncharted: The Lost Legacy (อัปเดต 1.09)
 - รูปในเกมที่แปลแล้ว 9 รูป: หนังสือภาพช่วงต้นเรื่องและข้อความปริศนา
 - ใช้คำแปลชุดเดียวกับ PS5 v6
 
 ## 📝 Change log (Uncharted 4 PS4)
+
+### v6 - 1 ม.ค. 2027
+- เปลี่ยนรูปปกใหม่แนวการ์ตูน
+- คำแปลและการทำงานเหมือน v5
 
 ### v5 - 1 ม.ค. 2027
 - ลายมือในสมุดบันทึกเป็นภาษาไทย รวมรูปที่แปล 59 รูป

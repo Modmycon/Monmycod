@@ -8,7 +8,7 @@
 | เครื่อง | เกม | ไฟล์ |
 |---|---|---|
 | **PS5** | Marvel's Spider-Man: Miles Morales | [`MMSM-Monmycod_v4.elf`](https://github.com/Modmycon/Monmycod/releases/tag/MMSM-v4) |
-| **PS4** (GoldHEN) | Marvel's Spider-Man: Miles Morales | [`MMSM-Monmycod-PS4_v4.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/MMSM-v4) |
+| **PS4** (GoldHEN) | Marvel's Spider-Man: Miles Morales | [`MMSM-Monmycod-PS4_v5.pkg`](https://github.com/Modmycon/Monmycod/releases/tag/MMSM-PS4-v5) |
 
 ## ✅ รองรับ
 
@@ -100,6 +100,10 @@
 - รองรับ PPSA01411, PPSA01417, PPSA01460 และ PPSA01461 ในไฟล์เดียว
 
 ## 📝 Change log (PS4)
+
+### v5 - 1 ม.ค. 2027
+- กลับไปใช้รูปปกแบบเดิม (หน้ากากสไปเดอร์แมน)
+- คำแปลและการทำงานเหมือน v4
 
 ### v4 - 1 ม.ค. 2027
 - แก้คำแปล 4 จุด เช่น คำสั่ง "ยิง" และวิธีกดปุ่มท่า Venom
